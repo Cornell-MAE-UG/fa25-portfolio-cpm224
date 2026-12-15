@@ -12,6 +12,7 @@ Design Process:
 We compared five airfoils and selected the NACA 4412 for its lift-to-drag ratio. We twisted the blade to target a 10° angle of attack along the span. 
 A preliminary model showed that a 6-inch blade would exceed the brake’s torque limit, so we shortened the span to 5 inches and sized it for 4 m/s. 
 A blade element momentum model predicted 1.22 W at 963 rpm.
+image: assets/images/Screenshot 2026-12-15 132929.png
 
 Wind Tunnel Testing:
 We varied the load using a magnetic particle brake and used logged wind speed, rotor speed, and calibrated brake torque to calculate shaft power and power coefficient. 
