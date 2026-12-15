@@ -18,6 +18,7 @@ Wind Tunnel Testing:
 We varied the load using a magnetic particle brake and used logged wind speed, rotor speed, and calibrated brake torque to calculate shaft power and power coefficient. 
 The rotor would not self-start below about 6.8 m/s, so we collected one sweep at about 6.4 m/s after startup. It peaked at 1.42 W at 2,208 rpm, above the 2,000 rpm steady-state limit. 
 The measured power coefficient peaked near 0.12, compared with 0.44 predicted at 4 m/s.
+image: assets/images/Screenshot 2026-12-15 133014.png
 
 My Contribution:
 I worked on the wind-tunnel testing of the blades. 
